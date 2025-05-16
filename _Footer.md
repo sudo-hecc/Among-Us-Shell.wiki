@@ -5,4 +5,4 @@
 ## But for the sake of the crew mates on the Skeld,
 # ARE YOU THE IMPOSTER???
 ### You are already quite **sus**, so
-# **WHAT ROLE ARE YOU**
+# **WHAT ROLE ARE YOU???**
